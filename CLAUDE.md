@@ -21,6 +21,7 @@ Claude ไม่มีความจำข้าม session ข้อมูล�
 - ย้ายแถวจาก `tasks/active.md` ไป `tasks/done/YYYY-MM.md` พร้อมวันที่เสร็จ
 
 ## แหล่งข้อมูล
+- Meta Ads: ตรวจแคมเปญจริงได้ ดูบัญชีและวิธีตรวจใน `brands/ad-accounts.md` · ผลตรวจเก็บที่ `logs/checks/`
 - Google Drive: อ่านได้ ใช้หา brief / media plan / report เก่า ลิงก์หลักเก็บไว้ใน `brands/<brand>.md`
 - Skill .md ของผู้ใช้: อยู่ใน `skills/` ใช้เมื่อเหมาะกับงาน ถ้าทำได้ดีกว่าด้วยวิธีอื่นไม่ต้องใช้ (ดู `skills/README.md`)
 
