@@ -47,16 +47,16 @@
 | A61 | โมใส่นม base (P1) | 10,000 | 15 ธ.ค. | 28 ธ.ค. | วันโพสต์ยังไม่ได้ยืนยัน |
 
 ## Tipco — Just Squeezed (KOL ธ.ค.)
-แหล่งข้อมูล: https://docs.google.com/spreadsheets/d/1BgtqTSH4v9p1ZwFOEvOo3X0Dtcbqq2C4eyQEqwFeXdQ/edit?gid=1941512338 (ดึงเมื่อ 17 ธ.ค. 2026) · งบ boost KOL รวม 133,530 + Gen code 41,500 (Price)
+แหล่งข้อมูล: https://docs.google.com/spreadsheets/d/1BgtqTSH4v9p1ZwFOEvOo3X0Dtcbqq2C4eyQEqwFeXdQ/edit?gid=1941512338 (ดึงเมื่อ 17 ธ.ค. 2026) · ⚠️ KOL เลื่อนเพราะงานถวายพระเพลิง → คาดว่าเริ่ม 20 · งบ boost KOL รวม 133,530 + Gen code 41,500 (Price)
 
 | KOL / เพจ | ประเภท | Boost | ระยะเวลา | วันโพสต์ | สถานะในชีต | สถานะใน Meta | Task ID |
 |---|---|---|---|---|---|---|---|
-| Brand case | MKT advertorial | 5,000 | 7 วัน | 17–18 ธ.ค. | (ว่าง) | ไม่มีแคมเปญ | ADS-TPC-261217-2 |
-| Marketing Oops! | MKT post | 5,000 | 7 วัน | 17–18 ธ.ค. | (ว่าง) | ไม่มีแคมเปญ | ADS-TPC-261217-2 |
+| Brand case | MKT advertorial | 5,000 | 7 วัน | ~20 (เลื่อน) | (ว่าง) | ไม่มีแคมเปญ | ADS-TPC-261217-2 |
+| Marketing Oops! | MKT post | 5,000 | 7 วัน | ~20 (เลื่อน) | (ว่าง) | ไม่มีแคมเปญ | ADS-TPC-261217-2 |
 | MarketThink | MKT advertorial | 5,000 | 7 วัน | 17–18 ธ.ค. | Boost done | ❓ ไม่เจอ | ADS-TPC-261217-3 |
 | Brand Buffet | MKT advertorial | 5,000 | 7 วัน | 4 ธ.ค. | Boost done | ✅ 4–13 ธ.ค. ใช้ไป 5,000 | — |
 | MarketPlus Online | MKT advertorial | 5,000 | 7 วัน | 4 ธ.ค. | (ว่าง) | ✅ 4–13 ธ.ค. ใช้ไป 5,000 | ADS-TPC-261217-8 |
-| KOL ฝั่งลูกค้า Product Hunt 50 คน | Client's KOL | 30,000 | 20 วัน | ❓ | (ว่าง) | — | ADS-TPC-261217-7 |
+| KOL ฝั่งลูกค้า Product Hunt 50 คน | Client's KOL | 30,000 | 20 วัน | ~20 (เลื่อน) | (ว่าง) | — | ADS-TPC-261217-7 |
 
 ## Flow ตั้งต้น (แก้ได้)
 1. KOL โพสต์ → 2. ขอ Spark code / Gen Code → 3. ตั้ง boost → 4. เช็คผล → 5. ใส่ในรีพอร์ต
