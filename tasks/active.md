@@ -20,11 +20,12 @@
 | ADS-TPC-261217-6 | ADS | TPC | setup | D05 โปรโมชัน 46 / D06 / D07 / D08 — 4 ชิ้น ชิ้นละ 9,700 (รวม 38,800) | — | — | 🟠 | ⏸ | ยังไม่มีลิงก์โพสต์และวันที่ → รอคอนเทนต์ / ขอวันโพสต์ | |
 | ADS-TPC-261217-7 | ADS | TPC | kol | KOL ฝั่งลูกค้า Review Product Hunt 50 คน · boost 30,000 · 20 วัน | 2026-12-18 | 2026-12-20 | 🟠 | ⏸ | เลื่อนเพราะงานถวายพระเพลิง → คาดว่าเริ่ม 20 ❓ ยืนยันวันจริง · ต้องได้ Spark/Gen code ครบ 50 คนก่อน | KOL |
 | ADS-TPC-261217-8 | ADS | TPC | kol | อัปเดตชีต KOL: MarketPlus Online ให้เป็น "Boost done" (Meta ใช้ไป 5,000 ระหว่าง 4–13 ธ.ค. แล้ว) | 2026-12-17 | 2026-12-18 | 🟢 | ⏳ | งานธุรการ | KOL |
-| ADS-DGF-261217-7 | ADS | DGF | setup | Retarget Meta PE ที่เลยวันเริ่ม 3 ตัว: A49 Gold KV 3,000 (เริ่ม 4 ธ.ค. จบ 31 ธ.ค.) · A48 Content Benefit น้ำแดง 10,000 (6 ธ.ค.) · A50 Gold How to Join 7,000 (12 ธ.ค.) | 2026-12-17 | 2026-12-04 | 🔴 | ⚠️ | ชีตยังเป็น "รอยิง" · ต้องสร้าง Custom Audience ENG + PAGE_IG (window 7 วัน ถ้ากลุ่มเล็กขยายเป็น 14/30) · A49 เหลือ 14 วันจาก 28 วัน ต้องเพิ่มงบต่อวัน ×2 · A48 ขึ้นกับ A14/A15 ที่ยังไม่ได้ยิง | |
+| ADS-DGF-261217-7 | ADS | DGF | setup | Retarget Meta PE ที่เลยวันเริ่ม 3 ตัว: A49 Gold KV 3,000 (เริ่ม 4 ธ.ค. จบ 31 ธ.ค.) · A48 Content Benefit น้ำแดง 10,000 (6 ธ.ค.) · A50 Gold How to Join 7,000 (12 ธ.ค.) | 2026-12-17 | 2026-12-04 | 🔴 | ⚠️ | ยังไม่มาร์กเขียวในชีต (เช็ค 17 ธ.ค.) · ต้องสร้าง Custom Audience ENG + PAGE_IG (window 7 วัน ถ้ากลุ่มเล็กขยายเป็น 14/30) · A49 เหลือ 14 วันจาก 28 วัน ต้องเพิ่มงบต่อวัน ×2 · A48 ขึ้นกับ A14/A15 ที่ยังไม่ได้ยิง | |
 | ADS-DGF-261217-8 | ADS | DGF | setup | Prospecting Content Benefit (AWO-1) A14 Reach 3,000 + A15 PE 7,000 | 2026-12-17 | 2026-12-03 | 🔴 | ⚠️ | เลยวันเริ่ม 3 ธ.ค. ชีตยังเป็น "รอยิง" | |
 | ADS-DGF-261217-9 | ADS | DGF | setup | Prospecting GEO 4 ภาค (A18–A25) Meta Reach+PE รวม 34,000 | 2026-12-17 | 2026-12-18 | 🟠 | ⏳ | เริ่มพรุ่งนี้ 18 ธ.ค. | |
 | ADS-DGF-261217-10 | ADS | DGF | setup | Golden Hero VDO แจกทอง: Lookalike A30–A33 (21 ธ.ค.) + Retarget A51 Meta 12,000 / A52 TT 3,000 (24 ธ.ค.) | 2026-12-18 | 2026-12-21 | 🟠 | ⏳ | Retarget ต้องรอคลิปโพสต์ 21 ธ.ค. แล้วค่อยเก็บ audience VV50/VV95/ENG | |
 | ADS-DGF-261217-11 | ADS | DGF | setup | Retarget ม.ค.–ก.พ.: A53/A54 Cutdown (7 ม.ค.) · A55/A56 Animate (17 ม.ค.) · A57 ฤกษ์เรียกทรัพย์ (28 ม.ค.) · A58 โพสต์ ก.พ. (8 ก.พ.) | 2027-01-05 | 2027-01-07 | 🟢 | ⏳ | ตั้งทีละตัวตามวัน | |
+| ADS-DGF-261217-12 | ADS | DGF | setup | A47 Hero VDO น้ำแดง Retarget **TikTok** VV 4,000 — ชีตเขียน "กำลังยิง" แต่ไม่ได้มาร์กเขียว (A46 Meta มาร์กเขียวแล้ว) | 2026-12-17 | 2026-11-23 | 🟠 | ❓ | ยืนยันว่ายิงแล้วหรือยัง | |
 
 แหล่งข้อมูล: DingFong: น้ำแดง + แจกทอง › แผนยิง KOL — https://docs.google.com/spreadsheets/d/1s_SH1NHW2M0kudEEoIgA0hxBnf6vRrHF7VTzmgkvOz8/edit?gid=1636076177
 
