@@ -19,6 +19,7 @@
 | DGF | Dingfong |
 | MOL | Molle |
 | CHS | ฉั่วฮะเส็ง (CHS) |
+| QDR | Queen Durian |
 | INT | งานภายในบริษัท / ไม่ผูกแบรนด์ |
 
 แบรนด์ใหม่: เพิ่มแถวที่นี่ + สร้าง `brands/<brand>.md` จาก `brands/_template.md`

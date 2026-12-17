@@ -58,6 +58,14 @@
 | MarketPlus Online | MKT advertorial | 5,000 | 7 วัน | 4 ธ.ค. | (ว่าง) | ✅ 4–13 ธ.ค. ใช้ไป 5,000 | ADS-TPC-261217-8 |
 | KOL ฝั่งลูกค้า Product Hunt 50 คน | Client's KOL | 30,000 | 20 วัน | ~20 (เลื่อน) | (ว่าง) | — | ADS-TPC-261217-7 |
 
+## Queen Durian — KOL Media Boosting
+ลูกค้าเลือกแพ็กเกจเดียว: **฿127,500 / 6 เดือน · 50 คลิป · TikTok 80% / Meta 20%** (ดู `brands/queen-durian.md`)
+| เฟส | ระดับ | งบ | KOL | วันโพสต์ | Code | สถานะ |
+|---|---|---|---|---|---|---|
+| 1 | Macro | 19,100 | ❓ | ❓ | | ⏳ |
+| 2 | Micro | 57,400 | ❓ | ❓ | | ⏳ |
+| 3 | Nano | 51,000 | ❓ | ❓ | | ⏳ |
+
 ## Flow ตั้งต้น (แก้ได้)
 1. KOL โพสต์ → 2. ขอ Spark code / Gen Code → 3. ตั้ง boost → 4. เช็คผล → 5. ใส่ในรีพอร์ต
 
