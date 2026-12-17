@@ -4,6 +4,7 @@
 Claude ไม่มีความจำข้าม session ข้อมูลทั้งหมดต้องอยู่ในไฟล์ที่นี่
 
 ## ทุก session ต้องทำก่อนตอบ
+0. **Recall:** ข้อความแรกของทุก session ต้องเริ่มด้วยสรุปงานที่เหลือ (hook `.claude/hooks/session-start.sh` ส่งข้อมูลมาให้แล้ว) แม้ผู้ใช้จะพิมพ์แค่ "สวัสดี"
 1. อ่าน `tasks/active.md` (งานที่ค้างอยู่ทั้งหมด)
 2. อ่าน `inbox/inbox.md` ถ้ามีงานใหม่ค้าง ให้คัดแยกตาม `_rules/categorize.md` แล้วย้ายไป `tasks/active.md`
 3. ดูวันนี้ (เวลาไทย Asia/Bangkok) แล้วเตือนงานตาม `_rules/reminders.md`
