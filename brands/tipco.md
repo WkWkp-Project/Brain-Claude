@@ -11,6 +11,19 @@
 |---|---|---|---|
 | Just Squeezed Phase 2 | (เติม) | media plan 500k | (เติม) |
 
+## แผน ธ.ค. 2026 (คอนเทนต์ใหม่ 9 ชิ้น · 82,900 · ชิ้นละ FB/IG Reach+PE + TikTok)
+| รหัส | ชิ้นงาน | งบ | สถานะ (17 ธ.ค.) |
+|---|---|---|---|
+| D01 | อัลบั้มกิจกรรม | 8,000 (FB) | Meta ใช้ 3,000 จบ 15 ธ.ค. ❓ |
+| D02 | ภาพนิ่ง | 10,860 | วิ่งอยู่ ถึง 20/23 ธ.ค. ✅ |
+| D03 | Reel #1 | 8,800 | เริ่ม 17 ธ.ค. ถึง 23/24 ธ.ค. |
+| D04 | Reel #2 | 8,800 | เริ่ม 17 ธ.ค. ถึง 23/24 ธ.ค. |
+| D05–D08 | โปรโมชัน 46, ชิ้นที่ 6–8 | ชิ้นละ 9,700 | ยังไม่โพสต์ |
+| D09 | ฟินสองเท่า คุ้มสองต่อ | 9,700 | โพสต์แล้ว ยังไม่ boost 🔴 |
+
+งบคอนเทนต์ทั้งก้อน 500,000 · เงินเผื่อเหลือ 2,999 (ยังไม่หัก TikTok 1–9 ธ.ค.)
+แผน: https://docs.google.com/spreadsheets/d/14fJtm-cZK10O1coBYIvX4B1S3kzLqOSMnyKlEq4w3QM/edit?gid=57992323
+
 ## ลิงก์ Drive สำคัญ (พบเมื่อ 17 ธ.ค. 2026)
 - Client_tipco just squeezd media plan 500k — https://docs.google.com/spreadsheets/d/14fJtm-cZK10O1coBYIvX4B1S3kzLqOSMnyKlEq4w3QM
 - Budget Just squeezed by Tipco_Phase2 — https://docs.google.com/spreadsheets/d/1Q_7SJe2gCn0WS-6iwXVRJ1j92ujvEBsGvcZNPj-2uNA
