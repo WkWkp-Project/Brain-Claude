@@ -25,7 +25,7 @@
 | ADS-DGF-261217-9 | ADS | DGF | setup | Prospecting GEO 4 ภาค (A18–A25) Meta Reach+PE รวม 34,000 | 2026-12-17 | 2026-12-18 | 🟠 | ⏳ | เริ่มพรุ่งนี้ 18 ธ.ค. | |
 | ADS-DGF-261217-10 | ADS | DGF | setup | Golden Hero VDO แจกทอง: Lookalike A30–A33 (21 ธ.ค.) + Retarget A51 Meta 12,000 / A52 TT 3,000 (24 ธ.ค.) | 2026-12-18 | 2026-12-21 | 🟠 | ⏳ | Retarget ต้องรอคลิปโพสต์ 21 ธ.ค. แล้วค่อยเก็บ audience VV50/VV95/ENG | |
 | ADS-DGF-261217-11 | ADS | DGF | setup | Retarget ม.ค.–ก.พ.: A53/A54 Cutdown (7 ม.ค.) · A55/A56 Animate (17 ม.ค.) · A57 ฤกษ์เรียกทรัพย์ (28 ม.ค.) · A58 โพสต์ ก.พ. (8 ก.พ.) | 2027-01-05 | 2027-01-07 | 🟢 | ⏳ | ตั้งทีละตัวตามวัน | |
-| ADS-DGF-261217-12 | ADS | DGF | setup | A47 Hero VDO น้ำแดง Retarget **TikTok** VV 4,000 — ชีตเขียน "กำลังยิง" แต่ไม่ได้มาร์กเขียว (A46 Meta มาร์กเขียวแล้ว) | 2026-12-17 | 2026-11-23 | 🟠 | ❓ | ยืนยันว่ายิงแล้วหรือยัง | |
+| ADS-DGF-261217-12 | ADS | DGF | setup | A47 Hero VDO น้ำแดง Retarget **TikTok** VV 4,000 (23 พ.ย.–28 ก.พ.) | 2026-12-17 | 2026-11-23 | 🔴 | ⚠️ | ผู้ใช้ยืนยัน: ยังไม่ได้ยิง · เลยวันเริ่ม 24 วัน → งบ พ.ย. 327 + ธ.ค. ที่ผ่านมาไม่ได้ใช้ ต้องเกลี่ยงบใหม่ 4,000 ให้ถึง 28 ก.พ. (~55 บาท/วัน) · audience TikTok VV6/VV15/ENG | |
 
 แหล่งข้อมูล: DingFong: น้ำแดง + แจกทอง › แผนยิง KOL — https://docs.google.com/spreadsheets/d/1s_SH1NHW2M0kudEEoIgA0hxBnf6vRrHF7VTzmgkvOz8/edit?gid=1636076177
 
