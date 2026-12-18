@@ -27,6 +27,7 @@
 | ADS-DGF-261217-11 | ADS | DGF | setup | Retarget ม.ค.–ก.พ.: A53/A54 Cutdown (7 ม.ค.) · A55/A56 Animate (17 ม.ค.) · A57 ฤกษ์เรียกทรัพย์ (28 ม.ค.) · A58 โพสต์ ก.พ. (8 ก.พ.) | 2027-01-05 | 2027-01-07 | 🟢 | ⏳ | ตั้งทีละตัวตามวัน | |
 | ADS-DGF-261217-12 | ADS | DGF | setup | A47 Hero VDO น้ำแดง Retarget **TikTok** VV 4,000 (23 พ.ย.–28 ก.พ.) | 2026-12-17 | 2026-11-23 | 🔴 | ⚠️ | ผู้ใช้ยืนยัน: ยังไม่ได้ยิง · เลยวันเริ่ม 24 วัน → งบ พ.ย. 327 + ธ.ค. ที่ผ่านมาไม่ได้ใช้ ต้องเกลี่ยงบใหม่ 4,000 ให้ถึง 28 ก.พ. (~55 บาท/วัน) · audience TikTok VV6/VV15/ENG | |
 | PLAN-QDR-261217-1 | PLAN | QDR | plan | Queen Durian KOL boosting ฿127,500 / 6 เดือน (50 คลิป · TikTok 80% / Meta 20%) → ทำแผนยิงรายเดือน/รายเฟส | 2026-12-18 | — | 🟠 | ❓ | ต้องได้: เดือนเริ่ม, รายชื่อ KOL + วันโพสต์, ad account | KOL |
+| ADS-DGF-261218-1 | ADS | DGF | kol | Boost KOL มะพร้าว NPD + Addition (TikTok Spark) · คลิปที่โพสต์แล้ว: NPD 3 (Konjohn 2 ธ.ค., baramiocoffeerecap 4 ธ.ค., Pui_uncloud 14 ธ.ค.) + Coconut 8 (bowmomcjs 3 ธ.ค., เมานม/นายหญิง 8 ธ.ค., 510 Shot/tytyz.taze/เทรนเนอร์บอย/Unlocked Coffee/เชื่อปากมอส 14 ธ.ค.) | 2026-12-18 | 2026-12-18 | 🔴 | 🔨 | ผู้ใช้กำลังทำ 18 ธ.ค. · ถัดไป: มอทสายแฟ โพสต์ 22 ธ.ค. · ม.ค.–เม.ย. KOL/KOC ยัง tbc · ค่า Add ads 30 วัน ใช้ก้อน Media | KOL |
 
 แหล่งข้อมูล: DingFong: น้ำแดง + แจกทอง › แผนยิง KOL — https://docs.google.com/spreadsheets/d/1s_SH1NHW2M0kudEEoIgA0hxBnf6vRrHF7VTzmgkvOz8/edit?gid=1636076177
 

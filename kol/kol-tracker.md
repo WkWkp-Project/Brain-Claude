@@ -46,6 +46,20 @@
 | A63 | tee.suwannukul (P1) | 8,000 | 8 ธ.ค. | 21 ธ.ค. | |
 | A61 | โมใส่นม base (P1) | 10,000 | 15 ธ.ค. | 28 ธ.ค. | วันโพสต์ยังไม่ได้ยืนยัน |
 
+## Dingfong — มะพร้าวน้ำหอม (NPD + Coconut addition)
+แหล่งข้อมูล: [Client] Dingfong KOLs List Tracking › KOL Selected / Coconut — https://docs.google.com/spreadsheets/d/15hia2oV9DUjYcsxZpkyCWSaxE45JeNHp_0KOf7qmf9A/edit?gid=1078824527
+| กลุ่ม | KOL | วันโพสต์ | สถานะ boost |
+|---|---|---|---|
+| NPD | Konjohn Coffee Shop | 2 ธ.ค. | 🔨 กำลังทำ (18 ธ.ค.) |
+| NPD | baramiocoffeerecap | 4 ธ.ค. | 🔨 |
+| NPD | Pui_uncloud | 14 ธ.ค. | 🔨 |
+| NPD | มอทสายแฟ (กาแฟ) | 22 ธ.ค. | ⏳ รอโพสต์ |
+| NPD | สวัสดีครับผมชื่อกันต์ · หอมละมุนโฮมคาเฟ่ | ม.ค.–ก.พ. | ⏳ |
+| Coconut · Core Value | bowmomcjs | 3 ธ.ค. | 🔨 |
+| Coconut · Hero Menus | เมานม Coffee · นายหญิง นักชง | 8 ธ.ค. | 🔨 |
+| Coconut · Comparison | 510 Shot · tytyz.taze · เทรนเนอร์บอย · Unlocked Coffee · เชื่อปากมอสสิคะ | 14 ธ.ค. | 🔨 |
+| Coconut · ม.ค. Best Perform / ก.พ.–มี.ค. Cafe KOC / เม.ย. Best KOC | tbc | ม.ค.–เม.ย. | ⏳ รอรายชื่อ |
+
 ## Tipco — Just Squeezed (KOL ธ.ค.)
 แหล่งข้อมูล: https://docs.google.com/spreadsheets/d/1BgtqTSH4v9p1ZwFOEvOo3X0Dtcbqq2C4eyQEqwFeXdQ/edit?gid=1941512338 (ดึงเมื่อ 17 ธ.ค. 2026) · ⚠️ KOL เลื่อนเพราะงานถวายพระเพลิง → คาดว่าเริ่ม 20 · งบ boost KOL รวม 133,530 + Gen code 41,500 (Price)
 
