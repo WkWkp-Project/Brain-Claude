@@ -87,3 +87,18 @@
 - [Int] Dingfong KOLs [Oct-Dec 2026] — https://docs.google.com/spreadsheets/d/1yar22odobGpo5aPOVWnoxakqVPNmbaoc4xSITZmNJPU
 - [Client] Dingfong KOLs List Tracking — https://docs.google.com/spreadsheets/d/15hia2oV9DUjYcsxZpkyCWSaxE45JeNHp_0KOf7qmf9A
 - [Int] KOLs Rate Tipco suggest — https://docs.google.com/spreadsheets/d/1BgtqTSH4v9p1ZwFOEvOo3X0Dtcbqq2C4eyQEqwFeXdQ
+
+## Dingfong NPD — เทียบไฟล์ (เช็ค 18 ธ.ค.)
+| เฟส | KOL | สินค้า | โพสต์ | งบแผน | บูส |
+|---|---|---|---|---|---|
+| P1 Macro (30 พ.ย.–6 ธ.ค.) | Konjohn | มะพร้าว | 2 ธ.ค. | 10,000 | 🔨 กำลังทำ |
+| P1 Macro | งามชีวา | มะยงชิด | 3 ธ.ค. | 10,000 | ❓ |
+| P1 Macro | bowmomcjs | กล้วย | 1 ธ.ค. | 10,000 | ❓ |
+| P1 Macro | มานี มีคลาส | ท็อปปิ้ง | 2 ธ.ค. | 10,000 | ❓ |
+| P2 Micro (7–31 ธ.ค.) | baramiocoffeerecap / Pui_uncloud | มะพร้าว | 4 / 14 ธ.ค. | 3,377 | 🔨 |
+| P2 Micro | มอทสายแฟ | มะพร้าว | 22 ธ.ค. | 3,377 | ⏳ |
+| P2 Micro | chukaew68 / SUNWA Sigma | มะยงชิด | 7 / 15 ธ.ค. | 3,645 | ❓ |
+| P2 Micro | goodmood_coffee / tao_sep | กล้วย | 8 / 15 ธ.ค. | 3,645 | ❓ |
+| P2 Micro | FaahsaiCoffee / fahfahcoffee | ท็อปปิ้ง | 9 / 16 ธ.ค. | 3,645 | ❓ |
+| P3/P4 KOC (ม.ค./ก.พ.) | 5 คน | ทั้ง 4 | tbc | 12,000/เดือน | ⏳ |
+| Coconut addition | 8 คน (ชื่อฟ้า 5: เมานม, นายหญิง, tytyz.taze, เทรนเนอร์บอย, เชื่อปากมอส) | มะพร้าว | 3–14 ธ.ค. | Add ads 30 วัน | ❓ สีฟ้าแปลว่าอะไร |

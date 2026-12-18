@@ -25,9 +25,16 @@
 | ADS-DGF-261217-11 | ADS | DGF | setup | Retarget ม.ค.–ก.พ.: A53/A54 Cutdown (7 ม.ค.) · A55/A56 Animate (17 ม.ค.) · A57 ฤกษ์เรียกทรัพย์ (28 ม.ค.) · A58 โพสต์ ก.พ. (8 ก.พ.) | 2027-01-05 | 2027-01-07 | 🟢 | ⏳ | ตั้งทีละตัวตามวัน | |
 | PLAN-QDR-261217-1 | PLAN | QDR | plan | Queen Durian KOL boosting ฿127,500 / 6 เดือน (50 คลิป · TikTok 80% / Meta 20%) → ทำแผนยิงรายเดือน/รายเฟส | 2026-12-18 | — | 🟠 | ❓ | ต้องได้: เดือนเริ่ม, รายชื่อ KOL + วันโพสต์, ad account | KOL |
 | ADS-DGF-261218-1 | ADS | DGF | kol | Boost KOL มะพร้าว NPD + Addition (TikTok Spark) · คลิปที่โพสต์แล้ว: NPD 3 (Konjohn 2 ธ.ค., baramiocoffeerecap 4 ธ.ค., Pui_uncloud 14 ธ.ค.) + Coconut 8 (bowmomcjs 3 ธ.ค., เมานม/นายหญิง 8 ธ.ค., 510 Shot/tytyz.taze/เทรนเนอร์บอย/Unlocked Coffee/เชื่อปากมอส 14 ธ.ค.) | 2026-12-18 | 2026-12-18 | 🔴 | 🔨 | ผู้ใช้กำลังทำ 18 ธ.ค. · ถัดไป: มอทสายแฟ โพสต์ 22 ธ.ค. · ม.ค.–เม.ย. KOL/KOC ยัง tbc · ค่า Add ads 30 วัน ใช้ก้อน Media | KOL |
+| ADS-DGF-261218-2 | ADS | DGF | kol | Boost NPD มะยงชิด/กล้วย/ท็อปปิ้ง (TikTok Spark VV) · P1 Macro คนละ 10,000: งามชีวา 3 ธ.ค., bowmomcjs 1 ธ.ค., มานี 2 ธ.ค. · P2 Micro คนละ 3,645 (ถึง 31 ธ.ค.): chukaew68 7 ธ.ค., SUNWA Sigma 15 ธ.ค., goodmood_coffee 8 ธ.ค., tao_sep 15 ธ.ค., FaahsaiCoffee 9 ธ.ค., fahfahcoffee 16 ธ.ค. | 2026-12-18 | 2026-11-30 | 🔴 | ❓ | คลิปโพสต์ครบแล้ว (ไฟล์ลูกค้า KOL Selected เขียว) แต่ยังไม่รู้ว่าบูสหรือยัง · P1 แผนจบ 6 ธ.ค. ไปแล้ว · แผน NPD v3 ทุกแถวยัง "Waiting" | KOL |
+| ADS-DGF-261218-3 | ADS | DGF | kol | มาร์กเขียว KOL น้ำแดง Phase 2 (A65–A79) ในไฟล์แผนยิง KOL ให้ตรงกับที่ยิงแล้ว | 2026-12-18 | 2026-12-18 | 🟢 | ⏳ | ไฟล์ลูกค้าเขียวครบ (โพสต์ 10 ธ.ค.) แต่ไฟล์แผนเขียวแค่ A59–A63 | KOL |
+| DEV-FAL-261218-1 | DEV | FAL | build | Falcon: โพสต์บทความเว็บ ธ.ค. (1 ชิ้น) falconforprofessional.com — รับเนื้อหาจากแบรนด์ → ขึ้น staging → UAT → deploy | 2026-12-18 | 2026-12-31 | 🟠 | ⏸ | รอเช็คผล handover ก่อนโพสต์ · ทำ On-page SEO + AEO ตาม checklist · ไฟล์ Falcon Handover Information 18 DEC 2026.xlsx | |
+| DEV-FAL-261218-2 | DEV | FAL | od | Handover Falcon: ลบรหัสผ่าน 2 ช่อง (Backend Account, Salesforce PM agents) ก่อนส่งแบรนด์ + ตัดสินช่อง CHECK (Excluded, Workflow) | 2026-12-18 | 2026-12-21 | 🔴 | ⏳ | ในไฟล์ยังมีรหัสผ่านจริงเป็นตัวอักษร → ส่งแยกช่องทาง หรือขอบัญชีใหม่จาก Global | |
 
 แหล่งข้อมูล: DingFong: น้ำแดง + แจกทอง › แผนยิง KOL — https://docs.google.com/spreadsheets/d/1s_SH1NHW2M0kudEEoIgA0hxBnf6vRrHF7VTzmgkvOz8/edit?gid=1636076177
 
 แหล่งข้อมูล Tipco: แผนยิง ธ.ค. — https://docs.google.com/spreadsheets/d/14fJtm-cZK10O1coBYIvX4B1S3kzLqOSMnyKlEq4w3QM/edit?gid=57992323 · KOL — https://docs.google.com/spreadsheets/d/1BgtqTSH4v9p1ZwFOEvOo3X0Dtcbqq2C4eyQEqwFeXdQ/edit?gid=1941512338
 
 แหล่งข้อมูล Dingfong แผนแบรนด์: https://docs.google.com/spreadsheets/d/1s_SH1NHW2M0kudEEoIgA0hxBnf6vRrHF7VTzmgkvOz8/edit?gid=864381449 (แท็บ แผนยิง)
+
+แหล่งข้อมูล Falcon handover: https://docs.google.com/spreadsheets/d/1vyHUR3aHzcSA0ET8uE1-YEff984MaG6j/edit?gid=75595084
+แหล่งข้อมูล DGF NPD: ไฟล์ลูกค้า KOL Selected https://docs.google.com/spreadsheets/d/15hia2oV9DUjYcsxZpkyCWSaxE45JeNHp_0KOf7qmf9A/edit?gid=1078824527 · แผน DingFong_NPD_AdsPlan_v3.xlsx (Drive 1ztVch3bADf36eXkPWL0p0N9DBBbYoVnH · ไฟล์ภายใน)
